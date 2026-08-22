@@ -51,15 +51,14 @@ The dataset contains:
 - [x] Dataset loading
 - [x] Dataset understanding
 - [x] Exploratory Data Analysis
+- [x] Text preprocessing
+- [x] Bag-of-Words
+- [x] TF-IDF
+- [x] Multinomial Naive Bayes
+- [x] Logistic Regression
+- [x] Model evaluation and comparison
 
-### In Progress
-
-- [ ] Text preprocessing
-- [ ] Bag-of-Words
-- [ ] TF-IDF
-- [ ] Multinomial Naive Bayes
-- [ ] Logistic Regression
-- [ ] Model evaluation and comparison
+ ### In Progress
 - [ ] Most predictive words
 - [ ] Error analysis
 - [ ] Custom sentiment prediction function
