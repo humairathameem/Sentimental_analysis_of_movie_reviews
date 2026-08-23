@@ -1,74 +1,65 @@
 # ReviewSense — Sentiment Analysis of Movie Reviews
 
-## Project Overview
+## About the Project
 
-ReviewSense is a Natural Language Processing (NLP) project that uses machine learning to classify movie reviews as **positive** or **negative**.
+ReviewSense is an NLP project that predicts whether a movie review is **positive or negative** using machine learning.
 
-The project uses the **IMDB Dataset of 50K Movie Reviews** and explores how raw text can be transformed into numerical features that machine learning models can understand.
-
-## Objective
-
-The main objective of this project is to build a sentiment classification model that can:
-
-- Analyze movie reviews
-- Predict whether a review is positive or negative
-- Compare different machine learning approaches
-- Identify words that are strongly associated with positive and negative sentiment
-- Predict the sentiment of new, unseen reviews
+The project uses the **IMDB Dataset of 50K Movie Reviews** and covers the complete process of working with text data, from preprocessing and feature extraction to model training and evaluation.
 
 ## Dataset
 
-**Dataset:** IMDB Dataset of 50K Movie Reviews
+The dataset contains **50,000 movie reviews**, with:
 
-**Source:** Kaggle
-
-The dataset contains:
-
-- 50,000 movie reviews
 - 25,000 positive reviews
 - 25,000 negative reviews
-- 2 main columns:
-  - `review` — the movie review text
-  - `sentiment` — positive or negative
 
-## Technologies Used
+**Source:** Kaggle — IMDB Dataset of 50K Movie Reviews
+
+## Tools Used
 
 - Python
-- Jupyter Notebook
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
+- Pandas & NumPy
+- Matplotlib & Seaborn
 - Scikit-learn
 - NLTK
+- Jupyter Notebook
 
-## Project Progress
+## Approach
 
-### Completed
+The reviews were cleaned and converted into numerical features using two different approaches:
 
-- [x] Project overview
-- [x] Library setup
-- [x] Dataset loading
-- [x] Dataset understanding
-- [x] Exploratory Data Analysis
-- [x] Text preprocessing
-- [x] Bag-of-Words
-- [x] TF-IDF
-- [x] Multinomial Naive Bayes
-- [x] Logistic Regression
-- [x] Model evaluation and comparison
+- **Bag-of-Words + Multinomial Naive Bayes**
+- **TF-IDF + Logistic Regression**
 
- ### In Progress
-- [ ] Most predictive words
-- [ ] Error analysis
-- [ ] Custom sentiment prediction function
+The models were then compared using accuracy, precision, recall, and F1-score. The final model was also analyzed using a confusion matrix, predictive words, and error analysis.
 
-## Initial Findings
+## Results
 
-The initial analysis shows that:
+| Model | Features | Accuracy | F1-Score |
+|---|---|---:|---:|
+| Multinomial Naive Bayes | Bag-of-Words | 85.03% | 84.53% |
+| **Logistic Regression** | **TF-IDF** | **89.99%** | **90.04%** |
 
-- The dataset contains 50,000 reviews.
-- The dataset is evenly divided between positive and negative reviews.
-- There are no missing values in the main dataset columns.
-- Reviews vary considerably in length.
-- The raw reviews contain natural-language elements such as punctuation, capitalization, and HTML tags that need to be considered during preprocessing.
+**Logistic Regression with TF-IDF** was the best-performing model and correctly classified **8,999 out of 10,000 test reviews**.
+
+## Key Takeaway
+
+The project showed that TF-IDF combined with Logistic Regression can perform very well for movie-review sentiment classification. At the same time, the error analysis showed that things like **sarcasm, mixed opinions, negation, and context** can still be challenging for traditional NLP models.
+
+A custom prediction function was also created to classify new movie reviews.
+
+## Project Structure
+
+```text
+ReviewSense/
+│
+├── .venv/
+├── Data/
+│   └── IMDB Dataset.csv
+├── Images/
+├── Notebooks/
+│   └── ReviewSense_Sentiment_Analysis.ipynb
+├── Outputs/
+├── Summary/
+│   └── sentimental_analysis_summary.pdf
+└── README.md
