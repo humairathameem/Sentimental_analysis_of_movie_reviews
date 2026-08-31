@@ -24,6 +24,30 @@ The dataset contains **50,000 movie reviews**, with:
 - NLTK
 - Jupyter Notebook
 
+## Notebook Structure
+
+1. Project Overview
+2. Import Required Libraries
+3. Load the Dataset
+4. Understand the Dataset
+5. Exploratory Data Analysis (EDA)
+6. Text Preprocessing
+7. Encode the Target Variable
+8. Train-Test Split
+9. Bag-of-Words (BoW) Vectorization
+10. Multinomial Naive Bayes
+11. TF-IDF Vectorization
+12. Logistic Regression with TF-IDF
+13. Model Evaluation and Comparison
+14. Confusion Matrix
+15. Most Predictive Words
+16. Error Analysis
+17. Custom Sentiment Prediction Function
+18. Testing the Model on New Reviews
+19. Model Limitations and Possible Improvements
+20. Conclusion and Key Findings
+21. Final Project Summary
+
 ## Approach
 
 The reviews were cleaned and converted into numerical features using two different approaches:
